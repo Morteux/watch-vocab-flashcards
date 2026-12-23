@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f4f5f8">
+    <meta name="description" content="時計部品・時計機構の英単語を学べるフラッシュカードです。">
+    <title>時計技術・部品 英単語フラッシュカード</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="app">
+        <header class="header">
+            <div class="eyebrow">WATCHMAKING VOCABULARY</div>
+            <h1>時計英単語カード</h1>
+            <p class="intro">日本語を見て、英語の名称を思い出そう。</p>
+        </header>
+
+        <section class="tools" aria-label="単語の検索と絞り込み">
+            <label class="search-wrap">
+                <span class="sr-only">単語を検索</span>
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <input id="search" type="search" placeholder="英語・日本語で検索" autocomplete="off">
+            </label>
+            <label class="select-wrap">
+                <span class="sr-only">カテゴリー</span>
+                <select id="category">
+                    <option value="">すべてのカテゴリー</option>
+                </select>
+            </label>
+        </section>
+
+        <section class="progress-area" aria-label="学習の進み具合">
+            <div class="progress-top">
+                <span>覚えた単語</span>
+                <strong id="progress-text">0 / 223</strong>
+            </div>
+            <div class="progress-track">
+                <div id="progress-bar" class="progress-fill"></div>
+            </div>
+        </section>
+
+        <section class="study-area">
+            <div class="card-meta">
+                <span id="category-label" class="category-chip">巻き上げ機構・動力源</span>
+                <span id="card-count" class="card-count">001 / 223</span>
+            </div>
+
+            <button id="flashcard" class="flashcard" type="button" aria-label="カードをめくる">
+                <span id="face-label" class="face-label">日本語</span>
+                <span id="term" class="term" lang="ja">地板</span>
+                <span id="hint" class="hint">タップして答えを表示</span>
+            </button>
+
+            <div class="answer-actions">
+                <button id="reveal" class="button button-primary" type="button">答えを見る</button>
+                <button id="remember" class="button button-success" type="button" disabled>覚えた</button>
+            </div>
+
+            <div class="navigation">
+                <button id="previous" class="button button-secondary" type="button" aria-label="前のカード">← 前へ</button>
+                <button id="next" class="button button-secondary" type="button">次へ →</button>
+            </div>
+
+            <div class="secondary-actions">
+                <button id="shuffle" class="text-button" type="button">順番をシャッフル</button>
+                <span class="action-divider">・</span>
+                <button id="reset" class="text-button" type="button">学習状況をリセット</button>
+                <span class="action-divider">・</span>
+                <button id="direction" class="text-button" type="button">出題方向：日 → 英</button>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <span id="deck-summary">全223語を収録</span>
+            <span>学習状況はこの端末に保存されます</span>
+        </footer>
+    </main>
+    <script src="words.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
